@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+python-multipart
+pydantic[email]
+python-jose[cryptography]
+bcrypt
+pypdf
+sentence-transformers
+torch
+faiss-cpu
+numpy
+requests
+gTTS
